@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+  
+  <!-- 简约黄金钥匙设计 - 用于闪屏页 -->
+  <!-- 钥匙圆环部分 -->
+  <path
+      android:pathData="M130,56 A44,44 0 1,1 130,144 A44,44 0 1,1 130,56 Z M130,78 A22,22 0 1,0 130,122 A22,22 0 1,0 130,78 Z"
+      android:fillColor="#FFD000"
+      android:fillType="evenOdd"/>
+  
+  <!-- 钥匙柄部分 -->
+  <path
+      android:pathData="M70,83 L85,83 L85,117 L70,117 Z"
+      android:fillColor="#FFD000"/>
+  
+  <!-- 钥匙齿部分 -->
+  <path
+      android:pathData="M40,92 L70,92 L70,100 L63,100 L63,108 L70,108 L70,117 L40,117 Z"
+      android:fillColor="#FFD000"/>
+  
+</vector>

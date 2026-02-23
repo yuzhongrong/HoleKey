@@ -1,0 +1,16 @@
+include ':app'
+include ':dexscreen'
+
+include ':core'
+include ':components:icons'
+include ':components:chartview'
+include ':subscriptions-core'
+include ':subscriptions-google-play'
+include ':subscriptions-dev'
+include ':subscriptions-fdroid'
+
+include ':solanakit'
+project(':solanakit').projectDir = new File(settingsDir, 'solana-kit-android/solanakit')
+
+include ':marketkit'
+project(':marketkit').projectDir = new File(settingsDir, 'market-kit-android/marketkit')

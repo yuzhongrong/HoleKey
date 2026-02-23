@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="1.206"
+      android:scaleY="1.206"
+      android:translateX="17.82"
+      android:translateY="17.82">
+    
+    <!-- 黑色背景 -->
+    <path
+        android:pathData="M0,7.5C0,3.358 3.358,0 7.5,0H52.5C56.642,0 60,3.358 60,7.5V52.5C60,56.642 56.642,60 52.5,60H7.5C3.358,60 0,56.642 0,52.5V7.5Z"
+        android:fillColor="#0F1014"/>
+    
+    <!-- 方案1: 简约钥匙孔 - 经典圆形钥匙孔 -->
+    <path
+        android:pathData="M30,12C23.373,12 18,17.373 18,24C18,29.018 21.16,33.294 25.594,34.969L24,48H36L34.406,34.969C38.84,33.294 42,29.018 42,24C42,17.373 36.627,12 30,12ZM30,19C32.761,19 35,21.239 35,24C35,26.761 32.761,29 30,29C27.239,29 25,26.761 25,24C25,21.239 27.239,19 30,19Z"
+        android:fillColor="#FFD000"
+        android:fillType="evenOdd"/>
+    
+  </group>
+</vector>

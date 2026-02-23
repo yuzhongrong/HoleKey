@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="1.206"
+      android:scaleY="1.206"
+      android:translateX="17.82"
+      android:translateY="17.82">
+    
+    <!-- 黑色背景 -->
+    <path
+        android:pathData="M0,7.5C0,3.358 3.358,0 7.5,0H52.5C56.642,0 60,3.358 60,7.5V52.5C60,56.642 56.642,60 52.5,60H7.5C3.358,60 0,56.642 0,52.5V7.5Z"
+        android:fillColor="#0F1014"/>
+    
+    <!-- 方案5: 钥匙 - 横向现代钥匙 -->
+    <path
+        android:pathData="M16,26C16,21.582 19.582,18 24,18C28.418,18 32,21.582 32,26C32,29.156 30.178,31.891 27.5,33.179V38H44V42H27.5V38H24.5V33.179C21.822,31.891 20,29.156 20,26H16ZM24,22C21.791,22 20,23.791 20,26C20,28.209 21.791,30 24,30C26.209,30 28,28.209 28,26C28,23.791 26.209,22 24,22Z"
+        android:fillColor="#FFD000"
+        android:fillType="evenOdd"/>
+    <!-- 钥匙齿 -->
+    <path
+        android:pathData="M36,38V34H38V38H36Z"
+        android:fillColor="#FFD000"/>
+    <path
+        android:pathData="M40,38V32H42V38H40Z"
+        android:fillColor="#FFD000"/>
+    
+  </group>
+</vector>

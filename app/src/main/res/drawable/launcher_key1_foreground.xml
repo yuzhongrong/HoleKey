@@ -1,0 +1,101 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="1.206"
+      android:scaleY="1.206"
+      android:translateX="17.82"
+      android:translateY="17.82">
+    
+    <!-- 亮黑色背景 -->
+    <path
+        android:pathData="M0,0H60V60H0Z"
+        android:fillColor="#1A1A1F"/>
+    
+    <!-- 传统钥匙样式1 - 经典直柄 -->
+    
+    <!-- 钥匙环 - 方形 -->
+    <path android:pathData="M24,8H26V10H24Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M26,8H28V10H26Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M28,8H30V10H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,8H32V10H30Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M32,8H34V10H32Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M24,10H26V12H24Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M26,10H28V12H26Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M28,10H30V12H28Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M30,10H32V12H30Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M32,10H34V12H32Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M24,12H26V14H24Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M26,12H28V14H26Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M28,12H30V14H28Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M30,12H32V14H30Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M32,12H34V14H32Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M24,14H26V16H24Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M26,14H28V16H26Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M28,14H30V16H28Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M30,14H32V16H30Z" android:fillColor="#1A1A1F"/>
+    <path android:pathData="M32,14H34V16H32Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M24,16H26V18H24Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M26,16H28V18H26Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M28,16H30V18H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,16H32V18H30Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M32,16H34V18H32Z" android:fillColor="#FFD000"/>
+    
+    <!-- 钥匙柄 -->
+    <path android:pathData="M28,18H30V20H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,18H32V20H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,20H30V22H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,20H32V22H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,22H30V24H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,22H32V24H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,24H30V26H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,24H32V26H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,26H30V28H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,26H32V28H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,28H30V30H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,28H32V30H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,30H30V32H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,30H32V32H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,32H30V34H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,32H32V34H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,34H30V36H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,34H32V36H30Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M28,36H30V38H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,36H32V38H30Z" android:fillColor="#FFD000"/>
+    
+    <!-- 钥匙齿 -->
+    <path android:pathData="M32,38H34V40H32Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M34,38H36V40H34Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M36,38H38V40H36Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M32,40H34V42H32Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M34,40H36V42H34Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M36,40H38V42H36Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M32,42H34V44H32Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M34,42H36V44H34Z" android:fillColor="#FFD000"/>
+    
+    <path android:pathData="M32,44H34V46H32Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M34,44H36V46H34Z" android:fillColor="#FFD000"/>
+    
+    <!-- 装饰 -->
+    <path android:pathData="M26,46H28V48H26Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M28,46H30V48H28Z" android:fillColor="#FFD000"/>
+    <path android:pathData="M30,46H32V48H30Z" android:fillColor="#FFD000"/>
+    
+  </group>
+</vector>

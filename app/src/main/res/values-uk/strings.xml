@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Version Update-->
+    <string name="VersionUpdate_NewVersionAvailable">Доступна нова версія</string>
+    <string name="VersionUpdate_CurrentVersion">Поточна версія</string>
+    <string name="VersionUpdate_LatestVersion">Остання версія</string>
+    <string name="VersionUpdate_WhatsNew">Що нового</string>
+    <string name="VersionUpdate_Download">Завантажити</string>
+    <string name="VersionUpdate_DownloadProgress">Завантаження... %1$d%%</string>
+    <string name="VersionUpdate_InstallUpdate">Встановити оновлення</string>
+    <string name="VersionUpdate_UpdateReady">Оновлення готове до встановлення</string>
+    <string name="VersionUpdate_Error">Помилка перевірки оновлень</string>
+    <string name="VersionUpdate_Checking">Перевірка оновлень...</string>
+    <string name="VersionUpdate_UpToDate">Додаток оновлено</string>
+    <string name="VersionUpdate_UpdateFailed">Помилка оновлення</string>
+    <string name="VersionUpdate_DownloadFailed">Помилка завантаження</string>
+    <string name="VersionUpdate_Installing">Встановлення оновлення...</string>
+    <string name="VersionUpdate_ReleaseNotes">Примітки до випуску</string>
+    <string name="VersionUpdate_Size">Розмір</string>
+    <string name="VersionUpdate_Published">Опубліковано</string>
+</resources>

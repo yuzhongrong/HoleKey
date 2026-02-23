@@ -1,0 +1,152 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    
+    <!-- 宇宙深空背景 -->
+    <path
+        android:pathData="M0,0 L288,0 L288,288 L0,288 Z"
+        android:fillColor="#000000"/>
+    
+    <!-- 更丰富的星空背景 -->
+    <!-- 第一层星点 -->
+    <path
+        android:pathData="M20,30 L22,30 L22,32 L20,32 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M50,25 L51,25 L51,26 L50,26 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M80,40 L82,40 L82,42 L80,42 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M120,35 L121,35 L121,36 L120,36 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M160,45 L162,45 L162,47 L160,47 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M200,30 L201,30 L201,31 L200,31 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M240,50 L242,50 L242,52 L240,52 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M270,40 L271,40 L271,41 L270,41 Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- 第二层星点 -->
+    <path
+        android:pathData="M30,70 L31,70 L31,71 L30,71 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M60,80 L62,80 L62,82 L60,82 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M100,75 L101,75 L101,76 L100,76 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M140,90 L142,90 L142,92 L140,92 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M180,85 L181,85 L181,86 L180,86 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M220,100 L222,100 L222,102 L220,102 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M260,90 L261,90 L261,91 L260,91 Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- 第三层星点 -->
+    <path
+        android:pathData="M40,130 L42,130 L42,132 L40,132 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M80,140 L81,140 L81,141 L80,141 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M120,135 L122,135 L122,137 L120,137 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M160,150 L162,150 L162,152 L160,152 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M200,145 L201,145 L201,146 L200,146 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M240,160 L242,160 L242,162 L240,162 Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- 第四层星点 -->
+    <path
+        android:pathData="M50,190 L51,190 L51,191 L50,191 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M90,200 L92,200 L92,202 L90,202 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M130,195 L132,195 L132,197 L130,197 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M170,210 L172,210 L172,212 L170,212 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M210,205 L211,205 L211,206 L210,206 Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M250,220 L252,220 L252,222 L250,222 Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- 大型吸积盘外环 - 深橙色 -->
+    <path
+        android:pathData="M50,70 A100,60 30 1,1 238,218 A100,60 30 1,1 50,70 Z"
+        android:fillColor="#FF4500"/>
+    
+    <!-- 吸积盘中环 - 橙色 -->
+    <path
+        android:pathData="M70,85 A80,48 30 1,1 218,203 A80,48 30 1,1 70,85 Z"
+        android:fillColor="#FF8C00"/>
+    
+    <!-- 吸积盘内环 - 亮黄色 -->
+    <path
+        android:pathData="M90,100 A60,36 30 1,1 198,188 A60,36 30 1,1 90,100 Z"
+        android:fillColor="#FFD700"/>
+    
+    <!-- 强烈的引力透镜效果 - 白色光带 -->
+    <path
+        android:pathData="M20,144 Q70,120 144,144 Q218,168 268,144"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    
+    <!-- 辅助引力透镜光带 -->
+    <path
+        android:pathData="M30,130 Q80,110 144,130 Q208,150 258,130"
+        android:strokeColor="#FFA500"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    
+    <!-- 黑洞事件视界 - 核心黑暗区域 -->
+    <path
+        android:pathData="M118,118 A20,20 0 1,1 170,170 A20,20 0 1,1 118,118 Z"
+        android:fillColor="#000000"/>
+    
+    <!-- 吸积盘前景扭曲效果 -->
+    <path
+        android:pathData="M100,125 A40,20 30 0,1 188,163"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    
+    <!-- 光晕效果 -->
+    <path
+        android:pathData="M95,95 A45,45 0 1,1 193,193 A45,45 0 1,1 95,95 Z"
+        android:fillColor="#FF8C00"
+        android:fillAlpha="0.3"/>
+    
+</vector>

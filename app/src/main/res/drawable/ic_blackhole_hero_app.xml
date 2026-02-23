@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 简约橙色钥匙图标 - 精确还原用户设计图 -->
+    
+    <!-- 斜向-45度钥匙设计 -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+        
+        <!-- 钥匙头部 - 大圆环 -->
+        <path
+            android:pathData="M54,20C70.57,20 84,33.43 84,50C84,66.57 70.57,80 54,80C37.43,80 24,66.57 24,50C24,33.43 37.43,20 54,20Z M54,32C64.49,32 73,40.51 73,51C73,61.49 64.49,70 54,70C43.51,70 35,61.49 35,51C35,40.51 43.51,32 54,32Z"
+            android:fillColor="#FFA500"
+            android:fillType="evenOdd"/>
+        
+        <!-- 钥匙柄 - 带圆角的长方形 -->
+        <path
+            android:pathData="M46,72C46,70.34 47.34,69 49,69L59,69C60.66,69 62,70.34 62,72L62,96C62,97.66 60.66,99 59,99L49,99C47.34,99 46,97.66 46,96Z"
+            android:fillColor="#FFA500"/>
+        
+        <!-- 钥匙齿 - 底部单齿 -->
+        <path
+            android:pathData="M30,88L46,88L46,99L30,99Z"
+            android:fillColor="#FFA500"/>
+            
+    </group>
+
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Version Update-->
+    <string name="VersionUpdate_NewVersionAvailable">Nieuwe versie beschikbaar</string>
+    <string name="VersionUpdate_CurrentVersion">Huidige versie</string>
+    <string name="VersionUpdate_LatestVersion">Laatste versie</string>
+    <string name="VersionUpdate_WhatsNew">Wat is er nieuw</string>
+    <string name="VersionUpdate_Download">Downloaden</string>
+    <string name="VersionUpdate_DownloadProgress">Downloaden... %1$d%%</string>
+    <string name="VersionUpdate_InstallUpdate">Update installeren</string>
+    <string name="VersionUpdate_UpdateReady">Update klaar voor installatie</string>
+    <string name="VersionUpdate_Error">Fout bij controleren van updates</string>
+    <string name="VersionUpdate_Checking">Updates controleren...</string>
+    <string name="VersionUpdate_UpToDate">De app is up-to-date</string>
+    <string name="VersionUpdate_UpdateFailed">Update mislukt</string>
+    <string name="VersionUpdate_DownloadFailed">Download mislukt</string>
+    <string name="VersionUpdate_Installing">Update installeren...</string>
+    <string name="VersionUpdate_ReleaseNotes">Release-opmerkingen</string>
+    <string name="VersionUpdate_Size">Grootte</string>
+    <string name="VersionUpdate_Published">Gepubliceerd</string>
+</resources>

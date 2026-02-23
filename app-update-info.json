@@ -1,0 +1,8 @@
+{
+  "version": "0.47.0",
+  "versionCode": 154,
+  "downloadUrl": "https://github.com/yuzhongrong/HoleKey/releases/download/v0.47.0/app-release.apk",
+  "releaseNotes": "- 新功能A\n- 修复问题B\n- 性能优化",
+  "forceUpdate": false,
+  "publishDate": "2026-02-12"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!-- 钥匙 - 仿参考图造型,斜向放置,居中显示 -->
+    <group
+        android:pivotX="144"
+        android:pivotY="144"
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:rotation="-45">
+
+        <!-- 钥匙头部 - 大圆环 -->
+        <path
+            android:pathData="M144,52C172.72,52 196,75.28 196,104C196,132.72 172.72,156 144,156C115.28,156 92,132.72 92,104C92,75.28 115.28,52 144,52Z"
+            android:fillColor="#FFD000"/>
+        <!-- 钥匙头部内圈(孔) -->
+        <path
+            android:pathData="M144,80C157.25,80 168,90.75 168,104C168,117.25 157.25,128 144,128C130.75,128 120,117.25 120,104C120,90.75 130.75,80 144,80Z"
+            android:fillColor="#000000"/>
+
+        <!-- 钥匙柄 - 粗矩形向下 -->
+        <path
+            android:pathData="M131,148L157,148L157,228L131,228Z"
+            android:fillColor="#FFD000"/>
+
+        <!-- 钥匙齿 - 向左突出的粗齿 -->
+        <path
+            android:pathData="M100,196L131,196L131,220L100,220Z"
+            android:fillColor="#FFD000"/>
+
+    </group>
+</vector>
